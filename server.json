@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/antt_operacao_transporte-mcp",
+  "title": "Operação de Transporte ANTT",
+  "description": "Look up a road freight transport operation registered with Brazil's ANTT by RNTRC and RENAVAM, confi",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/antt_operacao_transporte-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_antt_operacao_transporte"
+    }
+  ]
+}
